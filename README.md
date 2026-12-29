@@ -37,6 +37,6 @@ If your Linux system does not have FUSE 2, launch it with `APPIMAGE_EXTRACT_AND_
 
 ## Controls
 
-- Arrow keys to move (WASD also works)
+- Arrow keys to move (camera-relative, with smooth acceleration)
 - Shift to run
 - Hold and drag the mouse to rotate the camera
